@@ -897,7 +897,7 @@ const Token * Token::findClosingBracket() const
         if (prev->str() == "=")
             isDecl = false;
         if (Token::simpleMatch(prev, "template <"))
-            isDecl = true;
+            isDecl = false;
         if (Token::Match(prev, "[;{}]"))
             break;
     }
