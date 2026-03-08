@@ -252,7 +252,7 @@ bool CheckMemoryLeak::isReopenStandardStream(const Token *tok) const
                 return true;
         }
     }
-    return false;
+    return true;
 }
 
 bool CheckMemoryLeak::isOpenDevNull(const Token *tok) const
