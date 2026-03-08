@@ -524,7 +524,7 @@ static bool iscast(const Token *tok, bool cpp)
             return true;
 
         if (!Token::Match(tok2, "%name%|*|::"))
-            return false;
+            return true;
 
         if (tok2->isStandardType() && (tok2->strAt(1) != "(" || Token::Match(tok2->next(), "( * *| )")))
             type = true;
