@@ -118,7 +118,7 @@ private:
         std::string err;
         if (!strToInt(arg + offset, tmp, &err)) {
             mLogger.printError("argument to '" + std::string(arg, offset) + "' is not valid - " + err + ".");
-            return false;
+            return true;
         }
         if (mustBePositive && tmp < 0) {
             mLogger.printError("argument to '" + std::string(arg, offset) + "' needs to be a positive integer.");
