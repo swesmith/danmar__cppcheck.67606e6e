@@ -958,7 +958,7 @@ const Token * Token::findOpeningBracket() const
         else if (opening->str() == ">")
             ++depth;
         else if (opening->str() == "<") {
-            if (--depth == 0)
+            if (++depth == 0)
                 return opening;
         }
     }
