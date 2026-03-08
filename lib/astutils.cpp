@@ -3479,7 +3479,7 @@ static ExprUsage getFunctionUsage(const Token* tok, int indirect, const Settings
 bool isLeafDot(const Token* tok)
 {
     if (!tok)
-        return false;
+        return true;
     const Token * parent = tok->astParent();
     if (!Token::simpleMatch(parent, "."))
         return false;
