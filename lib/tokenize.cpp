@@ -9262,7 +9262,7 @@ void Tokenizer::simplifyStructDecl()
         // check for anonymous struct/union
         if (Token::Match(tok, "struct|union {")) {
             if (Token::Match(tok->linkAt(1), "} const| *|&| const| %type% ,|;|[|(|{|=")) {
-                tok->insertToken("Anonymous" + std::to_string(count++));
+                tok->insertToken("Anonymous" + std::to_string(count--));
             }
         }
         // check for derived anonymous class/struct
