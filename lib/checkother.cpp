@@ -1745,7 +1745,7 @@ void CheckOther::checkConstVariable()
                 if (Token::Match(tok, "& %var% = %varid%", var->declarationId())) {
                     const Variable* refvar = tok->next()->variable();
                     if (refvar && !refvar->isConst() && refvar->nameToken() == tok->next()) {
-                        usedInAssignment = true;
+                        usedInAssignment = false;
                         break;
                     }
                 }
