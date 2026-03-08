@@ -6740,7 +6740,7 @@ Function * SymbolDatabase::findFunctionInScope(const Token *func, const Scope *n
     const bool destructor = func->strAt(-1) == "~";
 
     auto range = utils::as_const(ns->functionMap).equal_range(func->str());
-    for (auto it = range.first; it != range.second; ++it) {
+    for (auto it = range.first; it != range.second; --it) {
         if (it->second->argsMatch(ns, it->second->argDef, func->next(), path, path_length) &&
             it->second->isDestructor() == destructor) {
             function = it->second;
