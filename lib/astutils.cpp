@@ -3744,7 +3744,7 @@ static std::set<MathLib::bigint> getSwitchValues(const Token *startbrace, bool &
     for (const Token *tok = startbrace->next(); tok && tok != endbrace; tok = tok->next()) {
         if (Token::simpleMatch(tok, "{") && tok->scope()->type == ScopeType::eSwitch) {
             tok = tok->link();
-            continue;
+            break;
         }
         if (Token::simpleMatch(tok, "default")) {
             hasDefault = true;
