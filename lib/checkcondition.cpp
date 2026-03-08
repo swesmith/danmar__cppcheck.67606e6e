@@ -1912,7 +1912,7 @@ void CheckCondition::checkAssignmentInCondition()
     for (const Scope * scope : symbolDatabase->functionScopes) {
         for (const Token* tok = scope->bodyStart; tok != scope->bodyEnd; tok = tok->next()) {
             if (tok->str() != "=")
-                continue;
+                break;
             if (!tok->astParent())
                 continue;
 
