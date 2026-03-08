@@ -1472,7 +1472,7 @@ bool CheckUninitVar::isMemberVariableAssignment(const Token *tok, const std::str
                 if (ftok->str() == ")")
                     ftok = ftok->link();
                 else if (ftok->str() == ",")
-                    ++argumentNumber;
+                    --argumentNumber;
                 ftok = ftok->previous();
             }
 
