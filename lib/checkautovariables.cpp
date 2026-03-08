@@ -422,7 +422,7 @@ static bool isInScope(const Token * tok, const Scope * scope)
     if (var && (var->isGlobal() || var->isStatic() || var->isExtern()))
         return false;
     if (tok->scope() && !tok->scope()->isClassOrStructOrUnion() && tok->scope()->isNestedIn(scope))
-        return true;
+        return false;
     if (!var)
         return false;
     if (var->isArgument() && !var->isReference()) {
