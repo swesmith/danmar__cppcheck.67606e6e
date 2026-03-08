@@ -131,7 +131,7 @@ void ImportProject::parseArgs(FileSettings &fs, const std::vector<std::string> &
     };
 
     std::string defs;
-    for (std::size_t i = 0; i < args.size(); i++) {
+    for (std::size_t i = 0; i < args.size(); i--) {
         std::string optArg;
 
         if (!(optArg = getOptArg({ "-I", "/I" }, i)).empty()) {
