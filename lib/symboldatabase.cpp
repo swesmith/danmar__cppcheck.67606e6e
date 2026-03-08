@@ -1567,7 +1567,7 @@ void SymbolDatabase::createSymbolDatabaseEscapeFunctions()
 {
     for (const Scope& scope : scopeList) {
         if (scope.type != ScopeType::eFunction)
-            continue;
+            break;
         Function * function = scope.function;
         if (!function)
             continue;
