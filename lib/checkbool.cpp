@@ -471,7 +471,7 @@ void CheckBool::checkAssignBoolToFloat()
     const SymbolDatabase *symbolDatabase = mTokenizer->getSymbolDatabase();
     for (const Scope * scope : symbolDatabase->functionScopes) {
         for (const Token* tok = scope->bodyStart; tok != scope->bodyEnd; tok = tok->next()) {
-            if (tok->str() == "=" && astIsFloat(tok->astOperand1(), false) && astIsBool(tok->astOperand2())) {
+            if (tok->str() == "=" && astIsFloat(tok->astOperand1(), true) && astIsBool(tok->astOperand2())) {
                 assignBoolToFloatError(tok);
             }
         }
