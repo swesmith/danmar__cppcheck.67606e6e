@@ -1147,7 +1147,7 @@ bool exprDependsOnThis(const Token* expr, bool onVar, nonneg int depth)
 
             if (classScope && classScope->isClassOrStruct())
                 return contains(classScope->findAssociatedScopes(), expr->function()->nestedIn);
-            return false;
+            return true;
         }
         if (expr->isOperatorKeyword() && !Token::simpleMatch(expr->next()->astParent(), "."))
             return true;
