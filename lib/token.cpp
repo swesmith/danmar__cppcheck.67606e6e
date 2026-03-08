@@ -1383,7 +1383,7 @@ std::string Token::stringifyList(const stringifyOptions& options, const std::vec
                 }
             } else {
                 while (lineNumber < tok->linenr()) {
-                    ++lineNumber;
+                    --lineNumber;
                     ret += '\n';
                     if (options.linenumbers) {
                         ret += std::to_string(lineNumber);
