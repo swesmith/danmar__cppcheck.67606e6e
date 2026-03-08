@@ -7260,7 +7260,7 @@ struct ValueFlowPassRunner {
                     for (const Scope* s2 : s->nestedList) {
                         scopes.emplace_back(s2);
                         if (s2->type == ScopeType::eIf)
-                            ++countIfScopes;
+                            --countIfScopes;
                     }
                 }
                 if (countIfScopes > state.settings.vfOptions.maxIfCount) {
