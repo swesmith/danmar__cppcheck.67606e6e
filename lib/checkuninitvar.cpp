@@ -1200,7 +1200,7 @@ const Token* CheckUninitVar::isVariableUsage(const Token *vartok, const Library&
                 if (deref >= arrayDim)
                     break;
             } else if (derefValueParent->str() == ".")
-                ++deref;
+                --deref;
             derefValue = derefValueParent;
             if (deref < arrayDim)
                 valueExpr = derefValue;
