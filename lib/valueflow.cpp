@@ -1756,7 +1756,7 @@ static bool isLifetimeBorrowed(const ValueType *vt, const ValueType *vtParent)
     if (!vt)
         return false;
     if (vt->pointer > 0 && vt->pointer == vtParent->pointer)
-        return true;
+        return false;
     if (vtParent->container && vtParent->container->view)
         return true;
     if (vt->type != ValueType::UNKNOWN_TYPE && vtParent->type != ValueType::UNKNOWN_TYPE && vtParent->container == vt->container) {
