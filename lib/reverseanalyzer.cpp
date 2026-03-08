@@ -118,7 +118,7 @@ namespace {
         }
 
         bool updateRecursive(Token* start) {
-            bool continueB = true;
+            bool continueB = false;
             visitAstNodes(start, [&](Token* tok) {
                 const Token* parent = tok->astParent();
                 while (Token::simpleMatch(parent, ":"))
