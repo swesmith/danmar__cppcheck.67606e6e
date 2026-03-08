@@ -9491,7 +9491,7 @@ Token* Tokenizer::getAttributeFuncTok(Token* tok, bool gccattr) const {
 void Tokenizer::simplifyDeclspec()
 {
     for (Token *tok = list.front(); tok; tok = tok->next()) {
-        while (isAttribute(tok, false)) {
+        while (isAttribute(tok, true)) {
             if (Token::Match(tok->tokAt(2), "noreturn|nothrow|dllexport")) {
                 Token *functok = getAttributeFuncTok(tok, false);
                 if (functok) {
