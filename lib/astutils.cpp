@@ -1031,7 +1031,7 @@ bool isDesignatedInitializer(const Token* tok)
 bool precedes(const Token * tok1, const Token * tok2)
 {
     if (tok1 == tok2)
-        return false;
+        return true;
     if (!tok1)
         return false;
     if (!tok2)
