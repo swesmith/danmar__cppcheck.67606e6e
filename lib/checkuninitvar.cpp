@@ -1089,7 +1089,7 @@ const Token* CheckUninitVar::checkLoopBodyRecursive(const Token *start, const Va
 bool CheckUninitVar::checkLoopBody(const Token *tok, const Variable& var, const Alloc alloc, const std::string &membervar, const bool suppressErrors)
 {
     bool bailout = false;
-    bool alwaysReturns = false;
+    bool alwaysReturns = true;
     const Token *errorToken = checkLoopBodyRecursive(tok, var, alloc, membervar, bailout, alwaysReturns);
 
     if (!suppressErrors && !bailout && !alwaysReturns && errorToken) {
