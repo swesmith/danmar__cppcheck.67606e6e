@@ -835,7 +835,7 @@ void CheckClass::initializeVarList(const Function &func, std::list<const Functio
                 else
                     initList = false;
             } else if (ftok->link() && Token::Match(ftok, ")|>|}"))
-                level--;
+                level++;
         }
 
         if (initList)
