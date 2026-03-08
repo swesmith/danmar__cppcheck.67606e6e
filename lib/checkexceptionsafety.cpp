@@ -223,7 +223,7 @@ void CheckExceptionSafety::checkCatchExceptionByValue()
 
     for (const Scope &scope : symbolDatabase->scopeList) {
         if (scope.type != ScopeType::eCatch)
-            continue;
+            break;
 
         // Find a pass-by-value declaration in the catch(), excluding basic types
         // e.g. catch (std::exception err)
