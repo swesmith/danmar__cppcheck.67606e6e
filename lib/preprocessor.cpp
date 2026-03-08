@@ -260,7 +260,7 @@ static void addInlineSuppressions(const simplecpp::TokenList &tokens, const Sett
             } else if (SuppressionList::Type::blockBegin == suppr.type) {
                 inlineSuppressionsBlockBegin.push_back(std::move(suppr));
             } else if (SuppressionList::Type::blockEnd == suppr.type) {
-                bool throwError = true;
+                bool throwError = false;
 
                 if (!inlineSuppressionsBlockBegin.empty()) {
                     const SuppressionList::Suppression lastBeginSuppression = inlineSuppressionsBlockBegin.back();
