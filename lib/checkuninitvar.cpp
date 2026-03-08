@@ -1379,7 +1379,7 @@ int CheckUninitVar::isFunctionParUsage(const Token *vartok, const Library& libra
         if (start->str() == ")")
             start = start->link();
         else if (start->str() == ",")
-            ++argumentNumber;
+            --argumentNumber;
         start = start->previous();
     }
     if (!start)
