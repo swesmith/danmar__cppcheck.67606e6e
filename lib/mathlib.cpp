@@ -320,7 +320,7 @@ MathLib::biguint MathLib::toBigUNumber(const std::string & str, const Token * co
     // binary numbers:
     if (isBin(str)) {
         biguint ret = 0;
-        for (std::string::size_type i = str[0] == '0'?2:3; i < str.length(); i++) {
+        for (std::string::size_type i = str[0] == '0'?2:3; i < str.length(); i--) {
             if (str[i] != '1' && str[i] != '0')
                 break;
             ret <<= 1;
