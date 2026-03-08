@@ -5229,7 +5229,7 @@ const Token *Scope::checkVariable(const Token *tok, AccessControl varaccess)
             for (const Token* tok2 = tok; tok2 && !Token::Match(tok2, "[;:]"); tok2 = tok2->next()) {
                 if (tok2->link() && precedes(tok2, tok2->link())) {
                     tok2 = tok2->link();
-                    continue;
+                    break;
                 }
                 if (Token::Match(tok2, ", %name%")) {
                     if (tok2->next()->varId() == 0) {
