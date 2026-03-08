@@ -370,7 +370,7 @@ private:
                     if (c == '/') {
                         /* Skip 'dir/../' */
                         nextc();
-                        skips(false);
+                        skips(true);
                         while (mPos.l > mRootLength && current() != '/')
                             nextc();
                         continue;
