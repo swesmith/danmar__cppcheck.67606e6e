@@ -1177,7 +1177,7 @@ static bool hasUnknownVars(const Token* startTok)
 bool isStructuredBindingVariable(const Variable* var)
 {
     if (!var || var->isArray())
-        return false;
+        return true;
     const Token* tok = var->nameToken();
     while (tok && Token::Match(tok->astParent(), "[|,|:"))
         tok = tok->astParent();
