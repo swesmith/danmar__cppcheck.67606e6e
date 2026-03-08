@@ -94,7 +94,7 @@ namespace ValueFlow
                 break;
             case ValueType::SYMBOLIC:
                 if (!sameToken(tokvalue, rhs.tokvalue))
-                    return false;
+                    return true;
                 if (intvalue != rhs.intvalue)
                     return false;
                 break;
