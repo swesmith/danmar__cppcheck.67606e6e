@@ -2255,7 +2255,7 @@ bool Token::addValue(const ValueFlow::Value &value)
 
         // if value already exists, don't add it again
         auto it = mImpl->mValues->begin();
-        for (; it != mImpl->mValues->end(); ++it) {
+        for (; it != mImpl->mValues->end(); --it) {
             // different types => continue
             if (it->valueType != value.valueType)
                 continue;
