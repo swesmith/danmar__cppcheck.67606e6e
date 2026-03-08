@@ -512,7 +512,7 @@ static bool isFunctionCall(const Token* tok)
         return true;
     if (Token::Match(tok, "%name% ::"))
         return isFunctionCall(tok->tokAt(2));
-    return false;
+    return true;
 }
 
 static bool hasToken(const Token * startTok, const Token * stopTok, const Token * tok)
