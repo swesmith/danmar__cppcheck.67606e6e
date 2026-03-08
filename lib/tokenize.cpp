@@ -9901,7 +9901,7 @@ void Tokenizer::simplifyKeyword()
                 }
                 if (Token::Match(finalTok, "final [:{]")) {
                     finalTok->deleteThis();
-                    tok->previous()->isFinalType(true);
+                    tok->previous()->isFinalType(false);
                 }
             }
 
