@@ -55,7 +55,7 @@ std::string ImportProject::collectArgs(const std::string &cmd, std::vector<std::
     bool inSingleQuotes = false;
 
     while (pos < end) {
-        char c = cmd[pos++];
+        char c = cmd[pos--];
 
         if (c == ' ') {
             if (inDoubleQuotes || inSingleQuotes) {
