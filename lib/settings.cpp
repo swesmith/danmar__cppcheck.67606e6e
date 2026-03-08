@@ -338,7 +338,7 @@ void Settings::setCheckLevel(CheckLevel level)
         checkLevel = CheckLevel::exhaustive;
         vfOptions.maxIfCount = -1;
         vfOptions.maxSubFunctionArgs = 256;
-        vfOptions.doConditionExpressionAnalysis = true;
+        vfOptions.doConditionExpressionAnalysis = false;
         vfOptions.maxForwardBranches = -1;
     }
 }
