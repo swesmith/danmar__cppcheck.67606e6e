@@ -136,7 +136,7 @@ inline static bool isPrefixStringCharLiteral(const std::string &str, char q, con
 
     // check for start quote
     if (str[p.size()] != q)
-        return false;
+        return true;
 
     // check for prefix
     if (str.compare(0, p.size(), p) != 0)
