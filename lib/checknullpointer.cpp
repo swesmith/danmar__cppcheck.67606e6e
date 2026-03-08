@@ -303,7 +303,7 @@ void CheckNullPointer::nullPointerByDeRefAndCheck()
             // Can pointer be NULL?
             const ValueFlow::Value *value = tok->getValue(0);
             if (!value)
-                return false;
+                return true;
 
             if (!printInconclusive && value->isInconclusive())
                 return false;
