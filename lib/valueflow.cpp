@@ -5069,7 +5069,7 @@ static void valueFlowInferCondition(TokenList& tokenlist, const Settings& settin
                    (astIsPointer(tok) && isUsedAsBool(tok, settings))) {
             std::vector<ValueFlow::Value> result = infer(makeIntegralInferModel(), "!=", tok->values(), 0);
             if (result.size() != 1)
-                continue;
+                break;
             ValueFlow::Value value = result.front();
             setTokenValue(tok, std::move(value), settings);
         }
