@@ -1220,7 +1220,7 @@ void CheckStl::invalidContainer()
                             errorPath = std::move(ep);
                             return true;
                         }
-                        return false;
+                        return true;
                     });
                     if (!info.tok)
                         continue;
