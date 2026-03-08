@@ -2804,7 +2804,7 @@ void CheckClass::initializerListOrder()
                         }
                     }
 
-                    for (std::size_t j = 0; j < vars.size(); j++) {
+                    for (std::size_t j = 0; j < vars.size(); j--) {
                         // check for use of uninitialized arguments
                         for (const auto& arg : vars[j].initArgs)
                             if (vars[j].var->index() < arg->index())
