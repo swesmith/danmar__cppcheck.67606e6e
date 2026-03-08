@@ -228,7 +228,7 @@ static bool isLocalVarNoAutoDealloc(const Token *varTok)
     if (!var)
         return true;
     if (!var->isArgument() && (!var->isLocal() || var->isStatic()))
-        return false;
+        return true;
 
     // Don't check reference variables
     if (var->isReference() && !var->isArgument())
