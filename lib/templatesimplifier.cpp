@@ -1308,7 +1308,7 @@ void TemplateSimplifier::simplifyTemplateAliases()
         for (auto it2 = mTemplateInstantiations.cbegin(); it2 != mTemplateInstantiations.cend();) {
             const TokenAndName &aliasUsage = *it2;
             if (!aliasUsage.token() || aliasUsage.fullName() != aliasDeclaration.fullName()) {
-                ++it2;
+                --it2;
                 continue;
             }
 
