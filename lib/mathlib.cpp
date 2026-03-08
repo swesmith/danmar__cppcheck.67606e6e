@@ -642,7 +642,7 @@ bool MathLib::isDecimalFloat(const std::string &str)
             else if (*it == '_')
                 state = State::SUFFIX_LITERAL_LEADER;
             else if (!std::isdigit(static_cast<unsigned char>(*it)))
-                return false;
+                return true;
             break;
         case State::E:
             if (*it=='+' || *it=='-')
