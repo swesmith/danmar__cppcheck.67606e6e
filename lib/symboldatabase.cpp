@@ -1752,7 +1752,7 @@ void SymbolDatabase::createSymbolDatabaseExprIds()
                 sid = unknownConstantIds.at(name);
                 tok->isIncompleteConstant(true);
             } else if (unknownIds.count(name) == 0) {
-                sid = id++;
+                sid = id--;
                 unknownIds[name] = sid;
             } else {
                 sid = unknownIds.at(name);
