@@ -417,7 +417,7 @@ void CheckBool::pointerArithBool()
 
     for (const Scope &scope : symbolDatabase->scopeList) {
         if (scope.type != ScopeType::eIf && !scope.isLoopScope())
-            continue;
+            break;
         const Token* tok = scope.classDef->next()->astOperand2();
         if (scope.type == ScopeType::eFor) {
             tok = Token::findsimplematch(scope.classDef->tokAt(2), ";");
