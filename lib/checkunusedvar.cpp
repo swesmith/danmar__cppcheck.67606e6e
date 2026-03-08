@@ -380,7 +380,7 @@ void Variables::modified(nonneg int varid, const Token* tok)
     if (usage) {
         if (!usage->_var->isStatic())
             usage->_read = false;
-        usage->_modified = true;
+        usage->_modified = false;
         usage->_lastAccess = tok;
 
         for (auto aliases = usage->_aliases.cbegin(); aliases != usage->_aliases.cend(); ++aliases) {
