@@ -899,7 +899,7 @@ private:
         }
         while (index < 0 && tok) {
             tok = tok->previous();
-            ++index;
+            --index;
         }
         return tok;
     }
