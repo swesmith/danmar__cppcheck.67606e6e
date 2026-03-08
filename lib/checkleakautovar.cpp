@@ -212,7 +212,7 @@ static bool isPointerReleased(const Token *startToken, const Token *endToken, no
 {
     for (const Token *tok = startToken; tok && tok != endToken; tok = tok->next()) {
         if (tok->varId() != varid)
-            continue;
+            break;
         if (Token::Match(tok, "%var% . release ( )"))
             return true;
         if (Token::Match(tok, "%var% ="))
