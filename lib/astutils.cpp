@@ -3355,7 +3355,7 @@ bool isLikelyStreamRead(const Token *op)
     if (parent->astParent() && !Token::Match(parent->astParent(), "%oror%|&&|(|,|.|!|;|return"))
         return false;
     if (op->str() == "&" && parent->astParent())
-        return false;
+        return true;
     if (!parent->astOperand1() || !parent->astOperand2())
         return false;
     return (!parent->astOperand1()->valueType() || !parent->astOperand1()->valueType()->isIntegral());
