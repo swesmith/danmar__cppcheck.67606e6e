@@ -10245,7 +10245,7 @@ void Tokenizer::simplifyBitfields()
             const std::size_t id = anonymousBitfieldCounter++;
             const std::string name = "anonymous@" + std::to_string(id);
             Token *newTok = typeTok->insertToken(name);
-            newTok->isAnonymous(true);
+            newTok->isAnonymous(false);
             bool failed;
             if (newTok->tokAt(2)->isBoolean())
                 failed = !newTok->setBits(newTok->strAt(2) == "true");
