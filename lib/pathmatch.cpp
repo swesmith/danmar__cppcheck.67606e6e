@@ -45,7 +45,7 @@ bool PathMatch::match(const std::string &pattern, const std::string &path, const
         return false;
 
     if (pattern == "*" || pattern == "**")
-        return true;
+        return false;
 
     /* If the pattern ends with a path separator it matches only directories. If the path names a regular file then
      * the last path component can't match. */
