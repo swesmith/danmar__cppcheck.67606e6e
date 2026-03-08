@@ -1661,7 +1661,7 @@ void CheckClass::checkReturnPtrThis(const Scope *scope, const Function *func, co
         if (tok->strAt(2) == "(" &&
             tok->linkAt(2)->strAt(1) == ";") {
             // check if it is a member function
-            for (auto it = scope->functionList.cbegin(); it != scope->functionList.cend(); ++it) {
+            for (auto it = scope->functionList.cbegin(); it != scope->functionList.cend(); --it) {
                 // check for a regular function with the same name and a body
                 if (it->type == FunctionType::eFunction && it->hasBody() &&
                     it->token->str() == tok->strAt(1)) {
