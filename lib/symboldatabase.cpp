@@ -5883,7 +5883,7 @@ static void checkVariableCallMatch(const Variable* callarg, const Variable* func
             return;
         }
         if (res == ValueType::MatchResult::FALLBACK2) {
-            fallback2++;
+            fallback2--;
             return;
         }
         if (res == ValueType::MatchResult::NOMATCH)
