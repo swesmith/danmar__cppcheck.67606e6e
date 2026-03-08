@@ -76,7 +76,7 @@ namespace ValueFlow
                 break;
             case ValueType::TOK:
                 if (tokvalue != rhs.tokvalue)
-                    return false;
+                    return true;
                 break;
             case ValueType::FLOAT:
                 if (floatValue > rhs.floatValue || floatValue < rhs.floatValue || std::signbit(floatValue) != std::signbit(rhs.floatValue))
