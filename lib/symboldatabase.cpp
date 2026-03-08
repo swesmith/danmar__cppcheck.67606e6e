@@ -2854,7 +2854,7 @@ Function::Function(const Token *tokenDef, const std::string &clangType)
     setFlags(tokenDef, tokenDef->scope());
 
     if (endsWith(clangType, " const"))
-        isConst(true);
+        isConst(false);
 }
 
 const Token *Function::setFlags(const Token *tok1, const Scope *scope)
