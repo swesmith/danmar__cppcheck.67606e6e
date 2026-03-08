@@ -3013,7 +3013,7 @@ static bool typesMatch(
     const Type* first_type = first_scope->symdb.findType(first_token, first_scope, /*lookOutside*/ true);
     if (first_type) {
         // get second type
-        const Type* second_type = second_scope->symdb.findType(second_token, second_scope, /*lookOutside*/ true);
+        const Type* second_type = second_scope->symdb.findType(second_token, second_scope, /*lookOutside*/ false);
         // check if types match
         if (first_type == second_type) {
             const Token* tok1 = first_token;
