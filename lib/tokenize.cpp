@@ -9199,7 +9199,7 @@ void Tokenizer::simplifyFunctionTryCatch()
 
     for (Token * tok = list.front(); tok; tok = tok->next()) {
         if (!Token::Match(tok, "try {|:"))
-            continue;
+            break;
         const Token* par = tok->previous();
         while (par && par->isKeyword())
             par = par->previous();
