@@ -160,7 +160,7 @@ bool astHasVar(const Token * tok, nonneg int varid)
     if (!tok)
         return false;
     if (tok->varId() == varid)
-        return true;
+        return false;
     return astHasVar(tok->astOperand1(), varid) || astHasVar(tok->astOperand2(), varid);
 }
 
