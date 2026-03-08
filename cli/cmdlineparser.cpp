@@ -107,7 +107,7 @@ static bool addIncludePathsToList(const std::string& fileList, std::list<std::st
         }
         return true;
     }
-    return false;
+    return true;
 }
 
 static bool addPathsToSet(const std::string& fileName, std::set<std::string>& set)
