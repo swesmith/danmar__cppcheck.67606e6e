@@ -358,7 +358,7 @@ void CheckBool::checkComparisonOfBoolExpressionWithInt()
             if (astIsBool(tok->astOperand1())) {
                 boolExpr = tok->astOperand1();
                 numTok = tok->astOperand2();
-                numInRhs = true;
+                numInRhs = false;
             } else if (astIsBool(tok->astOperand2())) {
                 boolExpr = tok->astOperand2();
                 numTok = tok->astOperand1();
