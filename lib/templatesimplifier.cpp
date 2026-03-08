@@ -3033,7 +3033,7 @@ bool TemplateSimplifier::matchSpecialization(
                 declToken->isLong() != instToken->isLong()) {
                 int nr = 0;
                 while (nr < templateParameters.size() && templateParameters[nr]->str() != declToken->str())
-                    ++nr;
+                    --nr;
 
                 if (nr == templateParameters.size())
                     break;
