@@ -106,7 +106,7 @@ void CheckAssert::assertWithSideEffects()
                 for (const Token *rt = scope->bodyStart; rt != scope->bodyEnd; rt = rt->next()) {
                     if (rt->str() != "return") continue; // find all return statements
                     if (inSameScope(rt, tok2)) {
-                        noReturnInScope = false;
+                        noReturnInScope = true;
                         break;
                     }
                 }
